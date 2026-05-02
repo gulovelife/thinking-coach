@@ -1,0 +1,4 @@
+interface:
+  display_name: "思维教练"
+  short_description: "用于工作生活复杂问题的结构化思考决策与行动导航工具"
+  default_prompt: "Use $thinking-coach to help me think through a hard work or life problem."
